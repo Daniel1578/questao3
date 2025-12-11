@@ -3,16 +3,16 @@ function calcularIMC() {
     const altura = Number(document.getElementById("altura").value);
     const resultado = document.getElementById("resultado");
 
-    // Limpa resultado anterior
+    
     resultado.innerHTML = "";
 
-    // Tratamento de erros
+
     if (peso <= 0 || altura <= 0) {
         resultado.innerHTML = " Peso e altura devem ser maiores que zero.";
         return;
     }
 
-    // Fórmula IMC
+    
     const imc = peso / (altura * altura);
 
     let classificacao = "";
@@ -28,4 +28,5 @@ function calcularIMC() {
     }
 
     resultado.innerHTML = `Seu IMC é ${imc.toFixed(2)} (${classificacao})`;
+
 }
